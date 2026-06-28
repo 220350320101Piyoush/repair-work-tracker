@@ -1,0 +1,6 @@
+{
+  "name": "Repair Work Tracker",
+  "description": "An Android application for repairmen to schedule calls, create and share quotes, get approval, and track active work time with a live timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
